@@ -2,7 +2,7 @@
 #Q1: File existence checker
 read -p "Enter a filename: " filename
 if [ -e "$filename" ]; then
-echo "File 'File '$filename' exists."
+echo "File '$filename' exists."
 size=$(stat -c %s "$filename")
 perms=$(stat -c %A "$filename")
 echo "Size        : $size bytes"
